@@ -562,3 +562,31 @@ Computer Science — Dorset College
 
 Project Regenesis — 2026
 
+
+
+\## Game Screenshots
+
+
+
+\### Main Menu
+
+!\[Main Menu](Screenshots/MainMenu.png)
+
+
+
+\### Gameplay
+
+!\[Gameplay](Screenshots/Gameplay.png)
+
+
+
+\### Boss Battle
+
+!\[Boss Battle](Screenshots/SpiderBoss.png)
+
+
+
+\### Mission Complete
+
+!\[Mission Complete](Screenshots/MissionComplete.png)
+
