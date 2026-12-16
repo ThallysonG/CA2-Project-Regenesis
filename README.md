@@ -6,13 +6,13 @@
 
 
 
-!\[Unity](https://img.shields.io/badge/Unity-6.3%20LTS-black)
+!\[Unity](https://img.shields.io/badge/Unity-6.3\_LTS-black)
 
 !\[Language](https://img.shields.io/badge/Language-C%23-blue)
 
 !\[Platform](https://img.shields.io/badge/Platform-Windows-green)
 
-!\[Status](https://img.shields.io/badge/Status-Playable%20Prototype-orange)
+!\[Status](https://img.shields.io/badge/Status-Playable\_Prototype-orange)
 
 
 
@@ -570,23 +570,31 @@ Project Regenesis — 2026
 
 \### Main Menu
 
-!\[Main Menu](Screenshots/MainMenu.png)
+
+
+!\[Main Menu](./Screenshots/MainMenu.png)
 
 
 
 \### Gameplay
 
-!\[Gameplay](Screenshots/Gameplay.png)
+
+
+!\[Gameplay](./Screenshots/Gameplay.png)
 
 
 
 \### Boss Battle
 
-!\[Boss Battle](Screenshots/SpiderBoss.png)
+
+
+!\[Boss Battle](./Screenshots/SpiderBoss.png)
 
 
 
 \### Mission Complete
 
-!\[Mission Complete](Screenshots/MissionComplete.png)
+
+
+!\[Mission Complete](./Screenshots/MissionComplete.png)
 
