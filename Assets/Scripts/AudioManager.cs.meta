@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: e7860fc962a8216428588b21ad1fc712
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - sfxSource: {instanceID: 0}
+  - shootSound: {instanceID: 0}
+  - jumpSound: {instanceID: 0}
+  - dnaCollectSound: {instanceID: 0}
+  - playerDamageSound: {instanceID: 0}
+  - enemyDeathSound: {instanceID: 0}
+  - missionCompleteSound: {instanceID: 0}
+  - missionFailedSound: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
